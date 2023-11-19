@@ -19,7 +19,7 @@ The game makes use of the D-Pad of the keyboard to control the player. Use the â
 ## Elements of the game
 
 **Main Menu**
-When the game is initially opened, the player is greeted with a beautiful start menu which consists of the start button, instructions, and the credits. The player is also allowed to choose their language option (English or Nederlands).
+* When the game is initially opened, the player is greeted with a beautiful start menu which consists of the start button, instructions, and the credits. The player is also allowed to choose their language option (English or Nederlands).
 
 **Action Items and Antagonists**
 * **Identity Thieves (Thieves)**: Identity thieves, the most frequent action items in the game. These action Items can only be avoided by dodging them with the D-Pad by clicking left or right. Once collided on, the user is immediately confronted with a multiple-choice question on identity theft. If the question is answered incorrectly, the player will lose a life.
